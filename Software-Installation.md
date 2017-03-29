@@ -1,3 +1,7 @@
+ (DE, to be translated)
+
+
+
 Als erstes den Pican2 auf den Rasperry Schrauben,
 
 SD Karte mit Betriebssystem RASPBIAN JESSIE LITE 4.4 Bestücken und den Pi damit starten.
